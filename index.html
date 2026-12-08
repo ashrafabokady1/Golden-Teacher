@@ -181,7 +181,7 @@ const sampleTeachers=[
 {id:'demo2',name:'سارة عبدالله',gender:'معلمة',qualification:'بكالوريوس لغة إنجليزية',experience:6,subject:'لغة إنجليزية',stage:'ابتدائي',district:'شرق الرياض',homePrice:140,onlinePrice:90,duration:60,mode:'حضوري وأونلاين',bio:'تأسيس ومهارات قراءة ومحادثة للأطفال.',status:'approved',demo:true},
 {id:'demo3',name:'خالد العتيبي',gender:'معلم',qualification:'بكالوريوس فيزياء',experience:10,subject:'فيزياء',stage:'ثانوي',district:'شمال وشرق الرياض',homePrice:180,onlinePrice:120,duration:60,mode:'أونلاين',bio:'شرح ومراجعة واستعداد للاختبارات.',status:'approved',demo:true}
 ];
-const allTeachers=()=>[...sampleTeachers,...cloudTeachers];
+const allTeachers=()=>[...cloudTeachers];
 function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3200)}
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='teachers')renderTeachers();if(id==='admin')openAdminPage()}
